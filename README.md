@@ -52,7 +52,7 @@ ssh-copy-id -i ~/.ssh/id_asterisk.pub -p 22 user@192.168.1.100
 ```bash
 mkdir -p /opt/sms-ami
 cd /opt/sms-ami
-wget https://raw.githubusercontent.com/YOUR_USERNAME/asterisk-sms-panel/main/server.py
+wget https://raw.githubusercontent.com/Dejan-Port/asterisk-sms/main/server.py
 ```
 
 Otvori `server.py` i podesi konfiguraciju:
