@@ -25,6 +25,12 @@ Web panel za slanje i prijem SMS poruka putem Asterisk AMI interfejsa i `chan_do
 
 ---
 
+## Screenshot
+
+![Asterisk SMS Panel](screenshot.png)
+
+---
+
 ## Pregled
 
 `server.py` je jedna Python datoteka koja:
